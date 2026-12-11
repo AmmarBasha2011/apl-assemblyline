@@ -1,0 +1,20 @@
+{
+  "name": "assemblyline",
+  "package": "assemblyline",
+  "version": "1.0.0",
+  "title": "مكتبة assemblyline للغة APL",
+  "description": "مكتبة assemblyline للغة APL. كلمات عربية للغة APL تلف حزمة assemblyline.",
+  "entry": "assemblyline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "assemblyline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "assemblyline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-assemblyline"
+}
